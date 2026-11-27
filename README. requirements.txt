@@ -1,3 +1,5 @@
+python -m pip install pygame-ce
+
 pygame>=2.5
 vosk>=0.3.45
 sounddevice>=0.4.6
